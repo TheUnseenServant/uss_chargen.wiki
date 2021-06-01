@@ -4,6 +4,7 @@ Our goal is to produce an NPC generator that will assist DMs in running their ga
 
 Design Goals
 * PHP based
+* MySQL storage
 * Targeting one version of the game at first
 * Useful
 * Easy to use
